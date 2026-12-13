@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://cqow47bch5ocs"]
+
+[ext_resource type="Script" uid="uid://boa5scnw8xkf7" path="res://scripts/camera_2d.gd" id="1_0wfyh"]
+[ext_resource type="Script" uid="uid://clvno1v8vljok" path="res://scripts/map.gd" id="1_sugp2"]
+[ext_resource type="PackedScene" uid="uid://c6takejyrn2f3" path="res://scenes/button.tscn" id="2_sugp2"]
+[ext_resource type="PackedScene" uid="uid://cp2js2jgdgod1" path="res://scenes/line.tscn" id="3_sugp2"]
+
+[node name="main" type="Node2D" unique_id=2086512406]
+
+[node name="Map" type="Node2D" parent="." unique_id=558916473]
+script = ExtResource("1_sugp2")
+button = ExtResource("2_sugp2")
+
+[node name="LineMap" parent="." unique_id=283676739 instance=ExtResource("3_sugp2")]
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=957565514]
+script = ExtResource("1_0wfyh")

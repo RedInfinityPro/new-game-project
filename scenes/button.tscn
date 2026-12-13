@@ -1,0 +1,58 @@
+[gd_scene format=3 uid="uid://c6takejyrn2f3"]
+
+[ext_resource type="Texture2D" uid="uid://iisvj7u7gaa" path="res://assets/Button.png" id="1_r04n3"]
+[ext_resource type="Script" uid="uid://cdqs5yiregl0s" path="res://scripts/texture_rect.gd" id="2_3q610"]
+
+[node name="Button" type="Control" unique_id=1926357507]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -952.0
+offset_bottom = -448.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1843666203]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("1_r04n3")
+script = ExtResource("2_3q610")
+
+[node name="GridContainer" type="GridContainer" parent="TextureRect" unique_id=1356844854]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="TextureRect/GridContainer" unique_id=869896729]
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 3
+
+[node name="HBoxContainer" type="HBoxContainer" parent="TextureRect/GridContainer/VBoxContainer" unique_id=2059665113]
+layout_mode = 2
+size_flags_vertical = 6
+
+[node name="NinePatchRect" type="NinePatchRect" parent="TextureRect/GridContainer/VBoxContainer/HBoxContainer" unique_id=318165108]
+layout_mode = 2
+
+[node name="Button" type="Button" parent="TextureRect/GridContainer/VBoxContainer/HBoxContainer/NinePatchRect" unique_id=1655305534]
+layout_mode = 0
+offset_left = -16.0
+offset_top = -16.0
+offset_right = 16.0
+offset_bottom = 16.0
+
+[node name="Label" type="Label" parent="." unique_id=1449408869]
+layout_mode = 0
+offset_left = 3.0
+offset_top = 132.0
+offset_right = 128.0
+offset_bottom = 155.0
+horizontal_alignment = 1
+
+[connection signal="pressed" from="TextureRect/GridContainer/VBoxContainer/HBoxContainer/NinePatchRect/Button" to="TextureRect" method="_on_button_pressed"]

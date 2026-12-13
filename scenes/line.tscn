@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://cp2js2jgdgod1"]
+
+[ext_resource type="Script" uid="uid://b8lcnch14imnl" path="res://scripts/line.gd" id="1_084u5"]
+
+[node name="Node2D" type="Node2D" unique_id=283676739]
+script = ExtResource("1_084u5")
+
+[node name="Line2D" type="Line2D" parent="." unique_id=660860060]
+width = 5.0
